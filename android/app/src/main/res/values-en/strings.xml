@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Todo App</string>
+    
+    <!-- 알림 메시지 현지화 -->
+    <string name="notification_title">Todo Reminder</string>
+    <string name="notification_message">You have a new todo</string>
+    <string name="notification_daily_reminder">Check today\'s todos</string>
+    <string name="notification_achievement">Goal achieved!</string>
+    <string name="notification_todo_reminder">It\'s time for your todo</string>
+    <string name="notification_welcome">Welcome!</string>
+    <string name="notification_reminder">Reminder</string>
+</resources> 

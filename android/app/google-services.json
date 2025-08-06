@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "446454039186",
+    "project_id": "onethingdo-6a235",
+    "storage_bucket": "onethingdo-6a235.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:446454039186:android:d99cde5bb0218d7e1cdc4b",
+        "android_client_info": {
+          "package_name": "com.example.onethingdo.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6rgX1ipL5GtwMQJ-jUhjgqAvJXP_bCTw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

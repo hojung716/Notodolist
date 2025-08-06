@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NotodoList</string>
+    
+    <!-- 알림 메시지 현지화 -->
+    <string name="notification_title">할 일 알림</string>
+    <string name="notification_message">새로운 할 일이 있습니다</string>
+    <string name="notification_daily_reminder">오늘의 할 일을 확인해보세요</string>
+    <string name="notification_achievement">목표를 달성했습니다!</string>
+    <string name="notification_todo_reminder">할 일 시간이 되었습니다</string>
+    <string name="notification_welcome">환영합니다!</string>
+    <string name="notification_reminder">리마인더</string>
+</resources> 

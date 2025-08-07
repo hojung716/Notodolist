@@ -129,8 +129,8 @@
   "foregroundNotTodoTitle": "오늘의 NOT TODO 완료! 🎉",
   "foregroundNotTodoBody": "\"{why}\" 때문에 \"{what}\"을 안 하는 건 어렵지만, 넌 할 수 있어! 오늘 힘들면 내일 다시 도전해봐. 긴장하지 마, 넌 잘하고 있어! 😎",
   
-  "achievementCelebration": "오늘도 달성했어요! 🎉",
-  "achievementDescription": "나의 멋진 목표를 공유하여 광고 없이 오늘 다른 사람들의 목표는 무엇이었는지 살펴보아요!\n나의 목표도 공유하면 누군가에게 큰 힘이 될 수 있어요 :)",
+  "achievementCelebration": "오늘도 목표 달성! 🎉",
+  "achievementDescription": "내가 해낸 이 순간, 같이 나눠볼까요? 🌈\n세상 어딘가의 누군가에게 큰 힘이 될 거예요 😊",
   "todayMotivationQuote": "오늘의 1%가 1년 뒤 37배이 된다.",
   
   "confirm": "확인",
@@ -150,5 +150,8 @@
   "logout": "로그아웃",
   "logoutConfirm": "로그아웃 확인",
   "logoutConfirmMessage": "정말 로그아웃하시겠습니까?",
-  "cancel": "취소"
+  "cancel": "나중에 할래요",
+  "exploreAdTitle": "딱 3초만 광고보기 🎯",
+  "exploreAdDescription": "전 세계 사람들이 오늘 어떤 목표를 이루었는지, 어떤 말에 힘을 얻었는지 궁금하지 않나요? 지금 바로 확인해보세요!",
+  "exploreNow": "지금 탐방하기 🚀"
 } 

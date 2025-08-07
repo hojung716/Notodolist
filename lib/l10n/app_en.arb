@@ -98,6 +98,9 @@
   "casualTuesdayBody": "Each day gets better — yesterday, today, and tomorrow!\nLet's keep going step by step ✨",
   "casualTuesdayTitle2": "Can't believe it's already Tuesday 🌀",
   "casualTuesdayBody2": "It's okay to slow down and check in 💗\nYou're doing just fine~",
+  "exploreAdTitle": "Just a quick 3-sec ad ! 🌍",
+  "exploreAdDescription": "Just 3 seconds of your time—then dive into \nreal goals and inspiring words from people all over the world. A little spark might be waiting for you!",
+  "exploreNow": "Let's explore! 🚀",
   
   "casualWednesdayTitle": "It's Wednesday! We're halfway 🧭",
   "casualWednesdayBody": "You've made it this far — that's huge!\nLet's power through the rest 💕",
@@ -129,8 +132,8 @@
   "foregroundNotTodoTitle": "NOT TODO done for today! 🎉",
   "foregroundNotTodoBody": "Skipping \"{what}\" 'cause of \"{why}\" is hard, but you got this! If today's rough, just try again tomorrow. No stress, you're doing great! 😎",
   
-  "achievementCelebration": "Achieved today too! 🎉",
-  "achievementDescription": "Share your amazing goals and explore other people's goals without ads!\nSharing your goals can be a great help to someone :)",
+  "achievementCelebration": "Goal achieved today! 🎉",
+  "achievementDescription": "Want to share this moment together? 🌈\nThis might give someone out there great courage 😊",
   "todayMotivationQuote": "Today's 1% becomes 37 times more in a year.",
   
   "confirm": "Confirm",
@@ -150,5 +153,5 @@
   "logout": "Logout",
   "logoutConfirm": "Logout Confirmation",
   "logoutConfirmMessage": "Are you sure you want to logout?",
-  "cancel": "Cancel"
+  "cancel": "Maybe later"
 } 

@@ -70,20 +70,8 @@ class AdUtils {
     );
   }
 
-  // 전면 광고 표시 (콜백 포함) - 공유 여부 확인 후 결정
+  // 전면 광고 표시 (콜백 포함)
   static Future<void> showInterstitialAd({VoidCallback? onAdDismissed}) async {
-    // 오늘 공유했는지 확인
-    final hasShared = await hasSharedToday();
-    
-    debugPrint('Checking if user shared today: $hasShared');
-    
-    if (hasShared) {
-      // 오늘 공유했으면 광고 없이 바로 콜백 실행
-      debugPrint('User shared today, skipping ad');
-      onAdDismissed?.call();
-      return;
-    }
-
     if (!_isInterstitialAdLoaded || _interstitialAd == null) {
       debugPrint('Interstitial ad not loaded');
       // 광고가 로드되지 않았으면 바로 콜백 실행

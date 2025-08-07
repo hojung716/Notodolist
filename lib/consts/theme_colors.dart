@@ -106,4 +106,64 @@ class ThemeColors {
         return Colors.brown.shade700;
     }
   }
+
+  // Bottom Sheet 배경색 (보완 색상)
+  static Color getBottomSheetBackgroundColor(String theme) {
+    switch (theme) {
+      case lavender:
+        return const Color(0xFFEFC75E); // 골드
+      case coral:
+        return Colors.cyan.shade600; // Cyan Blue
+      default: // brown
+        return const Color(0xFF2E8B57); // Rich Emerald Green
+    }
+  }
+
+  // Bottom Sheet 텍스트 색상 (보완 색상에 맞춤)
+  static Color getBottomSheetTextColor(String theme) {
+    switch (theme) {
+      case lavender:
+        return Colors.white; // 골드 배경에 흰색 텍스트
+      case coral:
+        return Colors.white; // Cyan 배경에 흰색 텍스트
+      default: // brown
+        return Colors.white; // Emerald 배경에 흰색 텍스트
+    }
+  }
+
+  // Bottom Sheet CTA 버튼 색상 (보완 색상)
+  static Color getBottomSheetCtaColor(String theme) {
+    switch (theme) {
+      case lavender:
+        return Colors.white; // 골드 배경에 흰색 버튼
+      case coral:
+        return Colors.white; // Cyan 배경에 흰색 버튼
+      default: // brown
+        return Colors.white; // Emerald 배경에 흰색 버튼
+    }
+  }
+
+  // Bottom Sheet CTA 버튼 텍스트 색상
+  static Color getBottomSheetCtaTextColor(String theme) {
+    switch (theme) {
+      case lavender:
+        return const Color(0xFFEFC75E); // 골드
+      case coral:
+        return Colors.cyan.shade600; // Cyan Blue
+      default: // brown
+        return const Color(0xFF2E8B57); // Rich Emerald Green
+    }
+  }
+
+  // Bottom Sheet 취소 버튼 테두리 색상
+  static Color getBottomSheetCancelBorderColor(String theme) {
+    switch (theme) {
+      case lavender:
+        return Colors.white; // 골드 배경에 흰색 테두리
+      case coral:
+        return Colors.white; // Cyan 배경에 흰색 테두리
+      default: // brown
+        return Colors.white; // Emerald 배경에 흰색 테두리
+    }
+  }
 } 

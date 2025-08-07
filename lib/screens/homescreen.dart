@@ -14,6 +14,7 @@ import 'package:NotodoList/riverpod/selected_provider.dart';
 import 'package:table_calendar/table_calendar.dart';
 import 'package:NotodoList/widget/one_thing_container.dart';
 import 'package:NotodoList/widget/one_thing_bottom_sheet.dart';
+import 'package:NotodoList/widget/explore_ad_bottom_sheet.dart';
 import 'package:NotodoList/widget/iphone_style_input.dart';
 
 
@@ -90,16 +91,14 @@ class _HomeScreenState extends ConsumerState<HomeScreen> with TickerProviderStat
   }
 
   Future<void> _navigateToExplore() async {
-    // 전면 광고 표시 후 Explore 화면으로 이동
-    await AdUtils.showInterstitialAd(
-      onAdDismissed: () {
-        if (mounted) {
-          Navigator.push(
-            context,
-            MaterialPageRoute(builder: (context) => const ExploreScreen()),
-          );
-        }
-      },
+    // bottom sheet로 광고 안내 후 전면 광고 표시
+    showModalBottomSheet(
+      context: context,
+      isScrollControlled: true,
+      backgroundColor: Colors.transparent,
+      isDismissible: true,
+      enableDrag: true,
+      builder: (context) => ExploreAdBottomSheet(theme: _currentTheme),
     );
   }
 

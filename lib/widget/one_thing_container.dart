@@ -108,8 +108,6 @@ class _OneThingContainerState extends State<OneThingContainer> {
                                   .eq('id', widget.id)
                                   .eq('author', userId); // 현재 사용자의 항목만 업데이트
                             }
-                            // 오늘 공유 완료로 표시 (타입별로)
-                            await AdUtils.markAsSharedToday(widget.type);
                           } catch (e) {
                             ScaffoldMessenger.of(context).showSnackBar(
                               SnackBar(content: Text(AppLocalizations.of(context)!.shareFailed(e.toString()))),
@@ -135,11 +133,10 @@ class _OneThingContainerState extends State<OneThingContainer> {
       
       // 다이얼로그 결과 처리
       if (result == 'share') {
-        // 공유 완료 - 이미 markAsSharedToday(widget.type)가 호출됨
+        // 공유 완료
         debugPrint('User shared today for ${widget.type}');
       } else if (result == 'ok') {
-        // 공유 취소 - 해당 타입의 공유 상태만 제거
-        await AdUtils.unmarkAsSharedToday(widget.type);
+        // 공유 취소
         debugPrint('User cancelled sharing for ${widget.type}');
       }
       

@@ -129,8 +129,8 @@
   "foregroundNotTodoTitle": "今日のNOT TODO完了！🎉",
   "foregroundNotTodoBody": "\"{why}\"だから\"{what}\"やらないのは大変だけど、君ならできるよ！今日つらかったらまた明日チャレンジしよう。気楽にね、君はすごいよ！😎",
   
-  "achievementCelebration": "今日も達成したよ！🎉",
-  "achievementDescription": "素晴らしい目標を共有して、広告なしで他の人の目標を見てみよう！\n自分の目標を共有すれば、誰かに大きな力になるかもしれません :)",
+  "achievementCelebration": "今日も目標達成、おめでとうございます！🎉",
+  "achievementDescription": "この達成感、誰かと分かち合いませんか？🌸\nあなたの一歩が、誰かの背中をそっと押してくれるかも。😊",
   "todayMotivationQuote": "今日の1%が1年後37倍になる。",
   
   "confirm": "確認",
@@ -150,5 +150,8 @@
   "logout": "ログアウト",
   "logoutConfirm": "ログアウト確認",
   "logoutConfirmMessage": "本当にログアウトしますか？",
-  "cancel": "キャンセル"
+  "cancel": "あとで見る",
+  "exploreAdTitle": "3秒だけ広告！🌍",
+  "exploreAdDescription": "たった3秒の広告で、世界中の人の目標や、心に響いた言葉をのぞいてみましょう！あなたにぴったりのヒントが見つかるかも？",
+  "exploreNow": "今すぐ見てみる 🚀"
 } 
